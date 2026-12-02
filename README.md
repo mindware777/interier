@@ -1,2 +1,2 @@
 # interier
-Freecad + MCP + Blender (Render)
+inge trazo 
