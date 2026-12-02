@@ -1,2 +1,2 @@
 # interier
-Freecad + MCP + Render Workbench (Cycles)
+Freecad + MCP + Blender (Render)
